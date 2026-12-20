@@ -1,0 +1,10 @@
+[project]
+name = "retail-system"
+version = "0.1.0"
+description = "Retail Shop Inventory & Billing System"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "pandas",
+    "seaborn",
+]
